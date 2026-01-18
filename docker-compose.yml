@@ -1,0 +1,11 @@
+services:
+  rest-api:
+    image: rest-api:latest
+    build:
+      context: .
+      dockerfile: dockerfile
+    ports:
+      - "8080:8080"
+    # Uncomment to pass environment variables or profiles
+    # environment:
+    #   - SPRING_PROFILES_ACTIVE=default
